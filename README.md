@@ -4,6 +4,7 @@ Senior Data Scientist | Machine Learning | Cloud & Generative AI
 📍 Toronto, Canada  
 📧 sajal001@gmail.com  
 🔗 https://www.linkedin.com/in/agarwalsajal/
+🔗 https://github.com/Sajalagarwal-ca
 
 ---
 
