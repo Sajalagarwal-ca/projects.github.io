@@ -81,21 +81,14 @@ Hands-on expertise across the **end-to-end ML lifecycle**: problem formulation, 
 
 ---
 
-### Regression-Based Forecasting for Cloud Spend
-- Designed a **regression-based forecasting model** to predict monthly cloud spend using historical usage, service category, and resource metadata.
-- Improved budget planning accuracy and reduced unexpected cost overruns.
-- Embedded forecasts into chargeback and financial planning workflows.
-
-**Keywords:** Regression, Forecasting, Financial Analytics, Azure, Python, SQL
-
----
-
 ### Fraudulent Loan Application Detection
 - Developed a **machine learning-based fraud detection system** for loan applications.
 - Performed EDA, feature engineering, scaling, and hyperparameter tuning.
 - Addressed **class imbalance using SMOTE**, achieving **F1-score > 0.75** with Random Forest.
 - Identified key fraud indicators including FICO score, debt-to-income ratio, and loan purpose.
-
+- [GitHub Project](https://github.com/Sajalagarwal-ca/Fraudulent-Loan-Application-Detection-Project)  
+- [YouTube Illustration](https://youtube.com/watch?v=yourvideoid)
+  
 **Keywords:** Fraud Detection, Classification, SMOTE, Random Forest, Machine Learning
 
 ---
